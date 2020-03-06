@@ -1,3 +1,22 @@
-### Network Privacy Project Proposal
+## Network Privacy Project Proposal
 
-![](https://blog.desdelinux.net/wp-content/uploads/2018/06/OnionShare-logo.jpg)
+OnionShare is a
+
+
+
+
+## Overview
+
+
+
+
+
+
+
+
+
+
+
+
+
+## References
