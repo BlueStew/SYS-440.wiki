@@ -1,11 +1,11 @@
-## Network Privacy Project Proposal
+# Network Privacy Project Proposal
 
 OnionShare is a
 
 
 
 
-## Overview
+# Overview
 
 
 
@@ -19,4 +19,4 @@ OnionShare is a
 
 
 
-## References
+# References
