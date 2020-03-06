@@ -32,6 +32,7 @@ Once installed, the program will connect to the TOR network. In the GUI you can 
 
 ## Build
 $ sudo apt-get update  
+`hello world`
 
 $ sudo apt-get install onionshare
  
