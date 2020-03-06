@@ -28,7 +28,8 @@ How traffic is made anonymous via TOR Browser:
 Once installed, the program will connect to the TOR network. In the GUI you can drag/upload your files and select "Start Sharing" to generate the random onion URL. The web server automatically disables sharing once the files are downloaded by the recipient and will terminate the site. 
 
 ## Build
-$ sudo apt-get update 
+$ sudo apt-get update  
+
 $ sudo apt-get install onionshare
  
 # References
