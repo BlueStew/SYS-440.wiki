@@ -10,6 +10,9 @@ https://www.expressvpn.com/blog/share-files-securely-and-anonymously-with-onions
 
 For this project, we set up an onion service, a file server running on the TOR network that can be used to anonymously share files with either a select few or the wider public.
 
+
+### Onion Routing
+![](https://miro.medium.com/max/800/1*tXAG0wU8b9JF7fidV_-rgg.png)
 [Demo](https://drive.google.com/file/d/1fBBzSM1ah4STzM9iMMNQlbCyx5308GEV/view?usp=sharing)
 
 
