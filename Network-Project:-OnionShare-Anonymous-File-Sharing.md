@@ -15,3 +15,4 @@ For this project, we set up an onion service, a file server running on the TOR n
 
 
 # References
+* https://www.whonix.org/wiki/OnionShare
