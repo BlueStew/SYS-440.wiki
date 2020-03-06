@@ -1,6 +1,6 @@
 # Network Privacy Project Proposal
 
-OnionShare is a
+OnionShare is a tool to share files of any size securely and anonymously.
 
 
 
