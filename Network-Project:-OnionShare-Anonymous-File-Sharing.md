@@ -13,7 +13,7 @@ For this project, we set up an onion service, a file server running on the TOR n
 By taking advantage of TOR networking, files uploaded in the share aren't directly surveilled or indexed like they would be with services like Google Drive or Dropbox, making the files almost completely private from any prying eyes.
 
 ### Onion Routing
-The multi-layered transport protocol in which the application is hosted on:
+The multi-layered transport protocol in which the application is based on:
 ![](https://miro.medium.com/max/800/1*tXAG0wU8b9JF7fidV_-rgg.png)
 Source: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Onion_diagram.svg/800px-Onion_diagram.svg.png 
 
