@@ -26,6 +26,10 @@ How traffic is made anonymous via TOR Browser:
 
 
 
+## Build
+$ sudo apt-get update
+$ sudo apt-get install onionshare
+ 
 # References
 * https://www.whonix.org/wiki/OnionShare
 * https://www.2daygeek.com/onionshare-secure-way-to-share-files-sharing-tool-linux/
