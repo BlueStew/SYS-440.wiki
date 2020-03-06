@@ -17,6 +17,11 @@ The multi-layered transport protocol in which the application is hosted on:
 ![](https://miro.medium.com/max/800/1*tXAG0wU8b9JF7fidV_-rgg.png)
 Source: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Onion_diagram.svg/800px-Onion_diagram.svg.png 
 
+
+### TOR Network
+How traffic is made anonymous via TOR Browser:
+![](https://images.theconversation.com/files/121643/original/image-20160508-2544-1pfrpgv.png?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip) 
+
 [Demo](https://drive.google.com/file/d/1fBBzSM1ah4STzM9iMMNQlbCyx5308GEV/view?usp=sharing)
 
 
