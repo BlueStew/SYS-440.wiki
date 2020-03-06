@@ -22,10 +22,13 @@ Source: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Onion_diagram.
 How traffic is made anonymous via TOR Browser:
 ![](https://images.theconversation.com/files/121643/original/image-20160508-2544-1pfrpgv.png?ixlib=rb-1.1.0&q=45&auto=format&w=754&fit=clip) 
 
-[Demo](https://drive.google.com/file/d/1fBBzSM1ah4STzM9iMMNQlbCyx5308GEV/view?usp=sharing)
 
 ### OnionShare
-Once installed, the program will connect to the TOR network. In the GUI you can drag/upload your files and select "Start Sharing" to generate the random onion URL. The web server automatically disables sharing once the files are downloaded by the recipient and will terminate the site. 
+Once installed, the program will connect to the TOR network. In the GUI you can drag/upload your files and select "Start Sharing" to generate the random onion URL. The web server automatically disables sharing once the files are downloaded by the recipient and will terminate the site.  
+![](https://1.bp.blogspot.com/-gAU3aKq_W5M/XG6Z2DJQipI/AAAAAAAACVw/RdX7I2oECdEW95-Z1FX2m-04XAbSoEflgCLcBGAs/s1600/onionshare.png) 
+
+[Demo](https://drive.google.com/file/d/1fBBzSM1ah4STzM9iMMNQlbCyx5308GEV/view?usp=sharing) 
+
 
 ## Build
 $ sudo apt-get update  
