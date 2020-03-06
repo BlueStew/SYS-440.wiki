@@ -1,6 +1,6 @@
 # Privacy Technology Project
 
-[TOR](https://www.torproject.org/) is a free and open-source software for enabling anonymous communication. The name is derived from an acronym for the original software project name "The Onion Router".  Specifically, the onion part comes from the way TOR handles traffic.  By layering packets in multiple layers of encryption as packets pass through a series of relays, TOR enable anyone to anonymously browse and download files on the internet.
+[TOR](https://www.torproject.org/) is a free and open-source software for enabling anonymous communication. The name is derived from an acronym for the original software project name "The Onion Router".  Specifically, the onion part comes from the way TOR handles traffic.  By layering packets in multiple layers of encryption as packets pass through a series of relays, TOR enables anyone to anonymously browse and download files on the internet.
 
 [OnionShare](https://onionshare.org/) is an open source tool that shares files of any size securely and anonymously. It creates a web server on your system in the form of a .onion site and is accessible through the Tor Browser.
 
