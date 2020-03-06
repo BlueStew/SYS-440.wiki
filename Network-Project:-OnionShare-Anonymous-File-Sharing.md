@@ -28,3 +28,5 @@ How traffic is made anonymous via TOR Browser:
 
 # References
 * https://www.whonix.org/wiki/OnionShare
+* https://www.2daygeek.com/onionshare-secure-way-to-share-files-sharing-tool-linux/
+
