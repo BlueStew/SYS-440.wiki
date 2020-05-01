@@ -14,7 +14,7 @@ It is a complete operating system designed to be used from a USB stick or a DVD 
 
 The security feature that i'll be focusing on is the ability for Tails to route all network traffic through TOR
 
-[Demo](https://drive.google.com/file/d/1fBBzSM1ah4STzM9iMMNQlbCyx5308GEV/view?usp=sharing) 
+[Demo](https://drive.google.com/file/d/1G7QbNnyyFKLkBxqUPjMQNlf4lnHZsFce/view?usp=sharing) 
 
 # Build
 
